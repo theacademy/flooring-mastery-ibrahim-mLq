@@ -1,0 +1,3 @@
+OrderNumber::CustomerName::State::TaxRate::ProductType::Area::CostPerSquareFoot::LaborCostPerSquareFoot::MaterialCost::LaborCost::Tax::Total
+1::elena k::CA::7.25::Marble::120::8.25::6.40::990.00::768.00::127.46::1885.46
+2::Zachary::CA::7.25::Cork::200::3.75::3.50::750.00::700.00::105.13::1555.13
